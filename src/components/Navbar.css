@@ -1,0 +1,17 @@
+.nav-img {
+	margin: 0 0 0 1em;
+}
+
+.nav-globalNavbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.nav-li {
+	padding: 1em;
+}
+
+.nav-ul {
+	list-style: none;
+	display: flex;
+}
