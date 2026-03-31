@@ -1,7 +1,6 @@
 import { useState } from "react";
+import { Outlet } from "react-router";
 
-import Contact from "./pages/Contact";
-import Home from "./pages/Home";
 import Navbar from "./components/Navbar";
 
 import "./App.css";
@@ -13,6 +12,9 @@ function App() {
 	return (
 		<>
 			<Navbar />
+			<main>
+				<Outlet />
+			</main>
 			{/* {countBeer}
 			<button onClick={() => setCountBeer(countBeer + 1)} type="button">
 				add one beer
@@ -23,7 +25,7 @@ function App() {
 			<button onClick={() => setCountBeer(countBeer - 1)} type="button">
 				one beer drunk
 			</button> */}
-			<Home />
+			{/* <Home /> */}
 			{/* <Contact /> */}
 		</>
 	);
